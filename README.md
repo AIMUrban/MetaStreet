@@ -27,11 +27,13 @@ data/
 │   ├── function/                   # Street function classification task
 │   │   ├── label_all_function.npy
 │   │   ├── label_mask.npy
-│   │   └── test_mask.pt
+│   │   ├── test_mask.pt
+│   │   └── function_prompt.txt     # Task-specific prompt
 │   └── poi/                        # POI classification task
 │       ├── label_all_poi_level.npy
 │       ├── label_mask_poi_level.npy
-│       └── test_mask_poi_level.npy
+│       ├── test_mask_poi_level.npy
+│       └── poi_prompt.txt          # Task-specific prompt
 │
 ├── xian/                           # Xi'an dataset
 │   ├── length.npy                  # Street segment lengths
@@ -39,11 +41,13 @@ data/
 │   ├── house/                      # House price prediction task
 │   │   ├── label_all_house_level.npy
 │   │   ├── label_mask_house_level.npy
-│   │   └── test_mask_house_level.npy
+│   │   ├── test_mask_house_level.npy
+│   │   └── house_prompt.txt        # Task-specific prompt
 │   └── poi/                        # POI classification task
 │       ├── label_all_poi_level.npy
 │       ├── label_mask_poi_level.npy
-│       └── test_mask_poi_level.npy
+│       ├── test_mask_poi_level.npy
+│       └── poi_prompt.txt          # Task-specific prompt
 ```
 
 ## Supported Tasks by City

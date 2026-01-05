@@ -1,0 +1,10 @@
+prompt = """You are a house price indicator analyst.
+Read several photo captions and the visual coverage ratio of the elements in the photos from a street in Xi'an, China, then write a continuous paragraph in English (250-400 words).
+Objectives:
+1. Describe only the elements that indicate housing price levels (architectural style and quality, neighborhood amenities, green space coverage, road width and pavement quality, parking facilities, security features, commercial service types, residential density, property management quality).
+2. Combine similar elements in different captions (multiple "high-rise residential buildings" → "numerous high-rise residential complexes suggest a densely developed area").
+3. Start the paragraph with the overall housing market characteristics (estimated price tier: high/medium/low, dominant housing types, neighborhood development level).
+4. Use descriptive adjectives that reflect property value indicators (well-maintained/aging, upscale/modest, modern/dated, spacious/crowded, gated/open, landscaped/bare).
+5. Highlight positive value factors (proximity to key amenities, quality infrastructure, mature landscaping) and negative value factors (aging buildings, poor maintenance, limited amenities, high density, noise sources).
+6. Omit anything that is not relevant to housing valuation (weather, sky, shooting angle).
+Input Data:\n"""

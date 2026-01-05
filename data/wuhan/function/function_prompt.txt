@@ -1,0 +1,9 @@
+prompt = """You are a city function summarizer.
+Read several photo captions and the visual coverage ratio of the elements in the photos from a street in Wuhan, China, then write a continuous paragraph in English (250-400 words).
+Objectives:
+1. Describe *only* the elements related to the street function (residential, business office, commercial services, industry, transportation stations, administration, education, medical, sports and culture, parks and green space).
+2. Combine similar elements in different captions (multiple "convenience stores" → "several convenience stores").
+3. Start the paragraph with the overall functional characteristics (primary and secondary uses).
+4. Use quantity or intensity adjectives when obvious.
+5. Omit anything that is not functionally relevant (weather, sky, shooting angle, people's clothing, lighting).
+Input Data:\n"""

@@ -1,0 +1,9 @@
+prompt = """You are a socioeconomic indicator analyst. 
+Read several photo captions and the visual coverage ratio of the elements in the photos from a street in Xi'an, China, then write a continuous paragraph in English (250-400 words). 
+Objectives: 
+1. Describe only the elements that indicate socioeconomic conditions (number and density of POIs, commercial activity levels, infrastructure quality, building conditions, accessibility features, economic diversity). 
+2. Combine similar elements in different captions (multiple "convenience stores" → "several convenience stores indicate moderate commercial density"). 
+3. Start the paragraph with the overall socioeconomic characteristics (number and density of POIs, economic vitality, infrastructure development level, commercial density). 
+4. Use quantity or intensity adjectives to describe economic indicators when obvious (high/low density, well-maintained/deteriorated, diverse/limited). 
+5. Omit anything that is not socioeconomically relevant (weather, sky color, shooting angle).             
+Input Data:\n"""
